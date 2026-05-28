@@ -1,9 +1,18 @@
+html {
+  &.is-lock {
+    overflow: hidden;
+  }
+}
+
 body {
   font-family: 'Onest', sans-serif;
   background-color: var(--color-white);
   color: var(--color-gray);
   font-size: 18px;
   font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 input,

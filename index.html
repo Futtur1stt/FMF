@@ -7,7 +7,6 @@
   <title>FMF</title>
   <link rel="icon" type="image/svg+xml" href="./images/logo.svg">
   <link rel="stylesheet" href="./styles/styles.css" />
-  <script src="./scripts/main.js" defer></script>
 </head>
 <body>
   <header class="header" data-js-header>
@@ -24,7 +23,7 @@
           </a>
         </div>
         <div class="header__overlay" data-js-header-overlay>
-          <nav class="header__menu visible-mobile">
+          <nav class="header__menu">
             <ul class="header__menu-list">
               <li class="header__menu-item">
                 <a class="header__menu-link" href="/">О продукте</a>
@@ -43,30 +42,32 @@
               </li>
             </ul>
           </nav>
-          <button 
-            class="burger-button header__burger-button hidden-mobile"
-            type="button"
-            aria-label="Open menu" 
-            title="Open menu"
-            data-js-header-burger-button
-          >
-            <span class="burger-button__line"></span>
-            <span class="burger-button__line"></span>
-          </button>
         </div>
+        <button 
+          class="burger-button header__burger-button visible-mobile"
+          type="button"
+          aria-label="Open menu" 
+          title="Open menu"
+          data-js-header-burger-button
+        >
+          <span class="burger-button__line"></span>
+          <span class="burger-button__line"></span>
+        </button>
         <div class="header__box">
-          <a class="header__button button visible-mobile" href="/">
+          <a class="header__button button hidden-mobile " href="/">
             Оставить заявку
           </a>
-          <a class="header__button button button--curcle visible-mobile" href="/">
+          <a class="button button--curcle hidden-mobile" href="/">
             <span class="icon icon--blue-arrow"></span>
           </a>
-          <a class="header__button button button--bin hidden-mobile" href="/">
+          <a class="button button--bin visible-mobile" href="/">
             <span class="icon icon--white-bin"></span>
           </a>
         </div>
       </div>
     </div>
   </header>
+
+  <script type="module" src="./scripts/main.js"></script>
 </body>
 </html>

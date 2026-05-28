@@ -1,8 +1,10 @@
 .burger-button {
   display: inline-flex;
   flex-direction: column;
-  justify-content: space-between;
+  /* justify-content: space-between; */
+  justify-content: center; 
   align-items: center;
+  gap: 6px;
   padding: 8px 4px;
   color: var(--color-light);
   background-color: transparent;
@@ -13,17 +15,11 @@
   &.is-active {
     .burger-button__line {
       &:first-child {
-        rotate: 45deg;
-        transform-origin: 0;
-        translate: 0.25em -0.17em;
-      }
-
-      &:nth-child(2) {
-        rotate: -45deg;
+        transform: rotate(45deg) translate(1px, 3px);
       }
 
       &:last-child {
-        width: 0;
+        transform: rotate(-45deg) translate(3px, -4px);
       }
     }
   }
@@ -35,6 +31,7 @@
   background-color: currentColor;
   border-radius: 1px;
   transition-duration: var(--transition-duration);
+  transform-origin: center;
 
   &:first-child {
     margin-top: 6px;

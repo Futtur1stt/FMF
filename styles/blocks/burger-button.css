@@ -1,0 +1,46 @@
+.burger-button {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 4px;
+  color: var(--color-light);
+  background-color: transparent;
+  border: none;
+  width: 40px;
+  height: 40px;
+
+  &.is-active {
+    .burger-button__line {
+      &:first-child {
+        rotate: 45deg;
+        transform-origin: 0;
+        translate: 0.25em -0.17em;
+      }
+
+      &:nth-child(2) {
+        rotate: -45deg;
+      }
+
+      &:last-child {
+        width: 0;
+      }
+    }
+  }
+}
+
+.burger-button__line {
+  width: 28px;
+  height: 2px;
+  background-color: currentColor;
+  border-radius: 1px;
+  transition-duration: var(--transition-duration);
+
+  &:first-child {
+    margin-top: 6px;
+  }
+
+  &:last-child {
+    margin-bottom: 6px;
+  }
+}

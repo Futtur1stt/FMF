@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" 
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <title>FMF</title>
+  <link rel="icon" type="image/svg+xml" href="./images/logo.svg">
+  <link rel="stylesheet" href="./styles/styles.css" />
+  <script src="./scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="header" data-js-header>
+    <div class="header__body">
+      <div class="header__body-wrapper container">
+        <div class="header__inner">
+          <a href="" class="header__logo logo">
+            <img 
+              class="logo__image" 
+              src="./images/logo.svg" 
+              alt=""
+              width="157" height="60"  
+            >
+          </a>
+        </div>
+        <div class="header__overlay" data-js-header-overlay>
+          <nav class="header__menu visible-mobile">
+            <ul class="header__menu-list">
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="/">О продукте</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="/">Состав</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="/">Для кого</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="/">Цена</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="/">Вопросы</a>
+              </li>
+            </ul>
+          </nav>
+          <button 
+            class="burger-button header__burger-button hidden-mobile"
+            type="button"
+            aria-label="Open menu" 
+            title="Open menu"
+            data-js-header-burger-button
+          >
+            <span class="burger-button__line"></span>
+            <span class="burger-button__line"></span>
+          </button>
+        </div>
+        <div class="header__box">
+          <a class="header__button button visible-mobile" href="/">
+            Оставить заявку
+          </a>
+          <a class="header__button button button--curcle visible-mobile" href="/">
+            <span class="icon icon--blue-arrow"></span>
+          </a>
+          <a class="header__button button button--bin hidden-mobile" href="/">
+            <span class="icon icon--white-bin"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+</body>
+</html>

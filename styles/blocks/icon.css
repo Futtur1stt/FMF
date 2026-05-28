@@ -1,0 +1,23 @@
+.icon {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 12px;
+}
+
+.icon::after {
+  content: '';
+  flex-shrink: 0;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 24px;
+  height: 24px;
+}
+
+.icon--blue-arrow::after {
+  background-image: url(../../icons/blue-arrow-top_right.svg);
+}
+
+.icon--white-bin::after {
+  background-image: url(../../icons/bin.svg);
+}

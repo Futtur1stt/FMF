@@ -54,7 +54,7 @@
           <span class="burger-button__line"></span>
         </button>
         <div class="header__box">
-          <a class="header__button button hidden-mobile " href="/">
+          <a class="header__button button hidden-mobile" href="/">
             Оставить заявку
           </a>
           <a class="button button--curcle hidden-mobile" href="/">
@@ -69,12 +69,12 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="hero__body">
         <div class="hero__main container">
           <h1 class="visually-hidden">FMF</h1>
           <div class="hero__wrapper">
-            <h2 class="hero__title">
+            <h2 class="hero__title" id="hero-title">
               Свобода</br> 
               движения
             </h2>
@@ -102,7 +102,8 @@
                   class="hero__image" 
                   src="./images/hero/img1.svg" 
                   alt=""
-                  width="588" height="744"  
+                  width="588" height="744"
+                  loading="lazy"  
                 >
               </div>
               <div class="hero__portion">
@@ -122,6 +123,56 @@
                 Комплекс, который питает суставы изнутри
                 и способствует обновлению хрящевой ткани
               </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="complex" aria-labelledby="complex-title">
+      <div class="complex__body">
+        <div class="complex__main container">
+          <div class="complex__header">
+            <h2 class="complex__title" id="complex-title">
+              Комплекс для тех, кто хочет свободно двигаться 
+              и заботиться о своих суставах каждый день
+            </h2>
+          </div>
+          <div class="complex__inner">
+            <div class="complex__wrapper">
+              <img 
+                class="complex__image" 
+                src="./images/complex/1.jpg" 
+                alt=""
+                width="753" height="479"
+                loading="lazy"  
+              >
+            </div>
+            <div class="complex__box">
+              <div class="complex__about">
+                <h3 class="complex__subtitle">
+                  Комплекс для ежедневной нутритивной поддержки 
+                  суставов и естественного обновления хрящевой ткани, 
+                  помогающий сохранять подвижность и комфорт 
+                  при активном образе жизни
+                </h3>
+                <div class="complex__description">
+                  <p>
+                    Это сбалансированный комплекс витаминов и микроэлементов, 
+                    разработанный для ежедневного приема. Он обеспечивает питание 
+                    суставов и стимулирует восстановление хряща, что дарит вам свободу 
+                    движений без дискомфорта даже при высоких физических нагрузках.
+                  </p>
+                </div>
+              </div>
+              <div class="complex__offer">
+                <a class="button button--blue" href="/">
+                  Оставить заявку
+                </a>
+                <a class="button button--curcle-big button--curcle-blue" href="/">
+                  <span class="icon icon--white-arrow"></span>
+                </a>
+              </div>
             </div>
           </div>
         </div>

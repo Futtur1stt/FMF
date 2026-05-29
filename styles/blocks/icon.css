@@ -21,3 +21,7 @@
 .icon--white-bin::after {
   background-image: url(../../icons/bin.svg);
 }
+
+.icon--white-arrow::after {
+  background-image: url(../../icons/white-arrow-top_right.svg.svg);
+}

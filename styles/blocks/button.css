@@ -33,8 +33,43 @@
   margin-left: 1px;
 }
 
+.button--curcle-big {
+  width: 56px;
+  height: 56px;
+  padding: 16px;
+}
+
+.button--curcle-blue {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
 .button--bin {
   background-color: transparent;
   width: 40px;
   height: 40px;
+}
+
+.button--blue {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  width: 253px;
+  height: 56px;
+  padding: 16px 24px;
+  font-size: 24px;
+}
+
+@media (width <= 768px) {
+  .button--curcle-big {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+  }
+
+  .button--blue {
+    font-size: 16px;
+    width: 161px;
+    height: 40px;
+    padding: 8px 16px;
+  }
 }

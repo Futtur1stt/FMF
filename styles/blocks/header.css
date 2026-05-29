@@ -64,11 +64,12 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  min-width: 242px;
+  width: 242px;
 }
 
 .header__button {
   min-width: 195px;
+  line-height: 133%;
 }
 
 @media (width <= 1024px) {
@@ -89,9 +90,9 @@
     justify-content: center;
   }
 
-  /* .header__box {
+  .header__box {
     width: auto;
-  } */
+  }
 }
 
 @media (width <= 768px) { 

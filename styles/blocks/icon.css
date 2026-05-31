@@ -23,5 +23,13 @@
 }
 
 .icon--white-arrow::after {
-  background-image: url(../../icons/white-arrow-top_right.svg.svg);
+  background-image: url(../../icons/white-arrow-top_right.svg);
+}
+
+.icon--prev::after {
+  background-image: url(../../icons/prev.svg);
+}
+
+.icon--next::after {
+  background-image: url(../../icons/next.svg);
 }

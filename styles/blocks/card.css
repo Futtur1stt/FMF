@@ -1,0 +1,111 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 24px;
+  padding: 40px 58px;
+  background-color: var(--color-accent-2);
+  color: var(--color-white);
+  max-width: 597px;
+  max-height: 320px;
+  border: none;
+  border-radius: 24px;
+}
+
+.card--alt {
+  background-color: transparent;
+
+  /* &:first-child {
+    align-self: flex-end;
+  } */
+}
+
+.card__wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -100px;
+  background-color: var(--color-white);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+
+  &::after {
+    content: '';
+    position: absolute;
+    /* Отступ от краёв родителя – регулируйте толщину рамки */
+    top: 8px;
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+    border: 2px solid var(--color-accent-2);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+}
+
+.card__title {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 100%;
+  text-align: center;
+}
+
+.card__description {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 120%;
+  text-align: center;
+}
+
+@media (width <= 1024px) {
+  .card {
+    justify-content: center;
+    row-gap: 16px;
+    padding: 20px 30px;
+    width: 327px;
+    height: 365px;
+    margin-top: 60px;
+  }
+
+  .card--alt {
+    padding: 10px 20px;
+    width: auto;
+    height: auto;
+  }
+
+  .card__wrapper {
+    margin-top: -150px;
+    width: 96px;
+    height: 96px;
+    z-index: 2;
+  }
+
+  .card__image {
+    width: 32px;
+    height: 32px;
+  }
+
+  .card__title {
+    font-size: 24px;
+  }
+
+  .card__description {
+    font-size: 14px;
+  }
+}
+
+@media (width <= 768px) {
+  .card {
+    padding: 15px 25px;
+  }
+
+  .card__wrapper {
+    margin-top: -180px;
+  }
+
+  .card--alt {
+    padding: 0;
+  }
+}

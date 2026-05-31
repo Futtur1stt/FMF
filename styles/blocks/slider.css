@@ -1,0 +1,22 @@
+.slider__button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center; 
+  position: absolute;
+  top: 53%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-color: var(--color-white);
+  color: var(--color-accent);
+  border: none;
+  border-radius: var(--border-radius);
+}
+
+.slider__button--prev { 
+  left: 4px; 
+}
+
+.slider__button--next { 
+  right: 4px; 
+}

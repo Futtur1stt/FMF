@@ -1,7 +1,6 @@
 .burger-button {
   display: inline-flex;
   flex-direction: column;
-  /* justify-content: space-between; */
   justify-content: center; 
   align-items: center;
   gap: 6px;

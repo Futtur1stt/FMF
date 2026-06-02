@@ -20,7 +20,6 @@
 .components__title,
 .components__title-description {
   font-size: 48px;
-  font-weight: 500;
   line-height: 110%;
   letter-spacing: -0.01em;
 }
@@ -70,7 +69,6 @@
 .components__subtitle {
   color: var(--color-black);
   font-size: 24px;
-  font-weight: 500;
   line-height: 120%;
 }
 

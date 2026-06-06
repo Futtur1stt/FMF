@@ -1,0 +1,166 @@
+.course__body {
+  margin-top: 120px;
+}
+
+.course__main {
+  display: grid;
+  grid-template-areas: 
+    'header header'
+    'wrapper inner';
+  grid-template-columns: 597px auto;
+  gap: 32px 24px;
+}
+
+.course__header {
+  grid-area: header;
+}
+
+.course__title {
+  color: var(--color-black);
+  font-size: 48px;
+  line-height: 110%;
+  letter-spacing: -0.01em;
+}
+
+.course__wrapper {
+  grid-area: wrapper;
+  display: flex;
+  flex-direction: column;
+  row-gap: 32px;
+}
+
+.course__box,
+.course__txt {
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+}
+
+.course__box {
+  margin-top: auto;
+}
+
+.course__txt {
+  align-self: self-start;
+}
+
+.course__description {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  width: 597px;
+  font-size: 18px;
+  line-height: 120%;
+}
+
+.course__footer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.course__inner {
+  grid-area: inner;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 80px;
+}
+
+.course__subtitle {
+  color: var(--color-black);
+  font-size: 32px;
+  line-height: 100%;
+}
+
+.course__txt-body {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+}
+
+.course__offer {
+  display: flex;
+  align-items: center;
+}
+
+@media (width <= 1024px) {
+  .course__body {
+    margin-top: 64px;
+  }
+
+  .course__main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    overflow: visible;
+  }
+
+  .course__wrapper {
+    order: 2;
+    row-gap: 24px;
+  }
+
+  .course__title {
+    font-size: 32px;
+  }
+
+  .course__description {
+    row-gap: 4px;
+    font-size: 16px;
+    width: auto;
+  }
+
+  .course__footer {
+    row-gap: 8px;
+  }
+
+  .course__inner {
+    order: 3;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 32px;
+    overflow: visible;
+  }
+
+  /* */
+  .course__txt {
+    display: flex;
+    flex-direction: column;
+    justify-self: start;
+    row-gap: 16px;
+  }
+
+  .course__subtitle {
+    font-size: 20px;
+  }
+
+  .course__txt-body {
+    row-gap: 12px;
+  }
+}
+
+@media (width <= 768px) {
+  .course__inner {
+    justify-content: start;
+    align-items: center;
+  }
+
+  .course__box,
+  .course__txt {
+    row-gap: 12px;
+    width: 200px;
+  }
+}
+
+@media (width <= 500px) {
+  .course__box,
+  .course__txt {
+    width: 200px;
+  }
+
+  .course__button {
+    width: 150px;
+  }
+}

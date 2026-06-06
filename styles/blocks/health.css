@@ -1,5 +1,8 @@
 .health__body {
   margin-top: 40px;
+  background: 
+    linear-gradient(to bottom, rgba(0,0,0,0) -10%, rgba(0,0,0,0.4) 100%),
+    url(../../images/health/1.jpg) 0 0 / cover no-repeat;
 }
 
 .health__main {
@@ -7,9 +10,9 @@
   flex-direction: column;
   justify-content: flex-start;
   row-gap: 276px;
-  background: 
+  /* background: 
     linear-gradient(to bottom, rgba(0,0,0,0) -10%, rgba(0,0,0,0.4) 100%),
-    url(../../images/health/1.jpg) 0 0 / cover no-repeat;
+    url(../../images/health/1.jpg) 0 0 / cover no-repeat; */
 }
 
 .health__wrapper {

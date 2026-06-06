@@ -16,7 +16,13 @@
   --transition-duration: 0.2s;
 }
 
-@media (max-width: 760px) {
+@media (width <= 1024px) {
+  :root {
+    --container-padding-x: 24px;
+  }
+}
+
+@media (width <= 768px) {
   :root {
     --container-padding-x: 16px;
   }

@@ -1,0 +1,12 @@
+.accordion-group {
+  display: grid;
+  align-items: center;
+  padding-inline: 155px;
+  row-gap: 4px;
+}
+
+@media (width <= 768px) {
+  .accordion-group {
+    padding-inline: 0;
+  }
+}

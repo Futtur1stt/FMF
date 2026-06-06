@@ -18,3 +18,7 @@
 @import "blocks/health.css";
 @import "blocks/number-card.css";
 @import "blocks/course.css";
+@import "blocks/instruction.css";
+@import "blocks/bordered-card.css";
+@import "blocks/accordion-group.css";
+@import "blocks/accordion.css";

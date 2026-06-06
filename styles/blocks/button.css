@@ -22,6 +22,14 @@
   }
 }
 
+.button--alt {
+  font-size: 24px;
+  line-height: 150%;
+  padding: 16px 24px;
+  width: 225px;
+  height: 56px;
+}
+
 .button--curcle {
   background-color: var(--color-white);
   color: var(--color-accent);
@@ -60,6 +68,14 @@
 }
 
 @media (width <= 768px) {
+  .button--alt {
+    font-size: 16px;
+    line-height: 150%;
+    padding: 8px 16px;
+    width: 150px;
+    height: 40px;
+  }
+
   .button--curcle-big {
     width: 40px;
     height: 40px;

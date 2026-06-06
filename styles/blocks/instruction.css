@@ -1,0 +1,51 @@
+.instruction__body,
+.instruction__footer {
+  margin-top: 120px;
+}
+
+.instruction__main {
+  display: flex;
+  flex-direction: column;
+}
+
+.instruction__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-content: center;
+  column-gap: 24px;
+}
+
+.instruction__item {
+  &:first-child {
+    background: url(../../images/bordered-card/bg1.jpg) 0 0 / cover no-repeat;
+  }
+
+  &:last-child {
+    background: url(../../images/bordered-card/bg2.jpg) 0 0 / cover no-repeat;
+  }
+}
+
+@media (width <= 1500px) {
+  .instruction__list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+  }
+
+  .instruction__item {
+    border-radius: 16px;
+
+    &:first-child,
+    &:last-child {
+      background-position: center;
+    }
+  }
+}
+
+@media (width <= 1024px) {
+  .instruction__body,
+  .instruction__footer {
+    margin-top: 64px;
+  }
+}

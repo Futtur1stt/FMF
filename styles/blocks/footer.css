@@ -1,0 +1,236 @@
+.footer__main {
+  display: flex;
+  flex-direction: column;
+  margin-top: 120px;
+}
+
+.footer__body {
+  display: grid;
+  grid-template-areas: 
+    'title title'
+    'wrapper inner';
+  grid-template-columns: 313px 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+.footer__title {
+  grid-area: title;
+  color: var(--color-black);
+  font-size: 48px;
+  line-height: 100%;
+}
+
+.footer__wrapper {
+  grid-area: wrapper;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.footer__wrapper-body,
+.footer__wrapper-extra {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+
+.footer__description {
+  font-size: 16px;
+  line-height: 120%;
+}
+
+.footer__mail {
+  color: var(--color-accent);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 120%;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+
+  &:hover {
+    color: var(--color-black);
+    text-decoration: none;
+  }
+
+  &:active {
+    transform: translateY(2px);
+    transition: transform 0.05s;
+  }
+}
+
+.footer__wrapper-extra {
+  justify-self: end;
+}
+
+.footer__inner {
+  grid-area: inner;
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+}
+
+.footer__offer {
+  display: flex;
+  width: 299px;
+}
+
+.footer__button {
+  width: 242px;
+}
+
+.footer__extra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 180px;
+  padding-block: 40px;
+}
+
+.footer__unique,
+.footer__logo,
+.footer__politics {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+  height: 91px;
+}
+
+.footer__unique,
+.footer__politics {
+  justify-content: end;
+}
+
+.footer__logo {
+  align-items: center;
+}
+
+.footer__copyright,
+.footer__rights {
+  color: var(--color-black);
+  font-size: 18px;
+  line-height: 120%;
+}
+
+.footer__BAD {
+  font-size: 14px;
+  line-height: 120%;
+  text-align: center;
+}
+
+.footer__politics {
+  align-items: end;
+}
+
+.footer__link {
+  color: var(--color-black);
+  font-size: 18px;
+  line-height: 120%;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-align: right;
+
+  &:hover {
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  &:active {
+    transform: translateY(2px);
+    transition: transform 0.05s;
+  }
+}
+
+@media (width <= 1024px) {
+  .footer__main {
+    margin-top: 80px;
+    row-gap: 40px;
+  }
+
+  .footer__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 36px;
+    padding: 16px;
+  }
+
+  .footer__title {
+    font-size: 32px;
+  }
+
+  .footer__wrapper {
+    row-gap: 16px;
+  }
+
+  .footer__wrapper-body,
+  .footer__wrapper-extra {
+    row-gap: 8px;
+  }
+
+  .footer__description {
+    font-size: 14px;
+  }
+
+  .footer__mail {
+    font-size: 20px;
+  }
+
+  .footer__extra {
+    flex-direction: column;
+    align-items: start;
+    row-gap: 24px;
+    padding-block: 0;
+  }
+
+  .footer__unique,
+  .footer__logo,
+  .footer__politics {
+    height: auto;
+  }
+
+  .footer__unique,
+  .footer__politics {
+    justify-content: start;
+    row-gap: 8px;
+  }
+
+  .footer__logo {
+    order: 1;
+    align-items: start;
+  }
+
+  .footer__politics {
+    order: 2;
+    align-items: start;
+  }
+
+  .footer__unique {
+    order: 3;
+    row-gap: 12px;
+  }
+
+  .footer__copyright,
+  .footer__rights {
+    font-size: 16px;
+  }
+
+  .footer__BAD {
+    text-align: left;
+  }
+
+  .footer__link {
+    font-size: 16px;
+    text-align: left;
+  }
+}
+
+@media (width <= 768px) {
+  .footer__offer {
+    width: 201px;
+  }
+
+  .footer__button {
+    width: 161px;
+  }
+}

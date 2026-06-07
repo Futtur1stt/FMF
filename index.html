@@ -5,7 +5,7 @@
   <meta name="viewport" 
         content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
   <title>FMF</title>
-  <link rel="icon" type="image/svg+xml" href="./images/logo.svg">
+  <link rel="icon" type="image/svg+xml" href="./images/logo/">
   <link rel="stylesheet" href="./styles/styles.css" />
 </head>
 <body>
@@ -13,10 +13,10 @@
     <div class="header__body">
       <div class="header__body-wrapper container">
         <div class="header__inner">
-          <a href="" class="header__logo logo">
+          <a class="header__logo logo" href="/">
             <img 
               class="logo__image" 
-              src="./images/logo.svg" 
+              src="./images/logo/logo-light.svg" 
               alt=""
               width="157" height="60"  
             >
@@ -849,6 +849,199 @@
       </div>
     </section>
   </main>
+
+  <footer class="footer">
+    <div class="footer__main container">
+      <div class="footer__body">
+        <h2 class="footer__title">
+          Остались вопросы? Напишите нам
+        </h2>
+        <div class="footer__wrapper">
+          <div class="footer__wrapper-body">
+            <div class="footer__description">
+              <p>
+                Эл. почта
+              </p>
+            </div>
+            <a class="footer__mail" href="mailto:info@test.ru">
+              info@test.ru
+            </a>
+          </div>
+          <div class="footer__wrapper-extra">
+            <div class="footer__description">
+              <p>
+                Мессенджеры
+              </p>
+            </div>
+            <div class="footer__soc1als soc1als">
+              <ul class="soc1als__list">
+                <li class="soc1als__item">
+                  <a class="soc1als__link button--curcle-big button--curcle-blue" href="/" aria-label="Telegram" title="Telegram">
+                    <svg width="31" height="26" viewBox="0 0 31 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M2.08999 10.8486C10.2537 7.29264 15.6962 4.94822 18.4175 3.81539C26.1962 0.580947 27.8106 0.0191971 28.865 0.000165823C29.0969 -0.00355293 29.6131 0.0537591 29.95 0.326103C30.23 0.55579 30.3087 0.866416 30.3481 1.08451C30.3831 1.30238 30.4312 1.79895 30.3919 2.18657C29.9719 6.61407 28.1475 17.3582 27.22 22.3173C26.8306 24.4155 26.0562 25.119 25.3081 25.1877C23.6806 25.3373 22.4469 24.1132 20.8719 23.0811C18.4087 21.4654 17.0175 20.4601 14.6244 18.8838C11.8594 17.062 13.6531 16.0606 15.2281 14.4243C15.6394 13.996 22.8056 7.47945 22.9412 6.88838C22.9587 6.81445 22.9762 6.53882 22.81 6.39357C22.6481 6.24788 22.4075 6.29776 22.2325 6.33714C21.9831 6.39314 18.05 8.99539 10.42 14.1434C9.30437 14.9108 8.29374 15.2849 7.38374 15.2652C6.38624 15.2438 4.46124 14.6999 3.03062 14.2353C1.28062 13.6653 -0.115008 13.3638 0.0074918 12.3956C0.0687418 11.8916 0.764367 11.3758 2.08999 10.8486Z" fill="white" />
+                    </svg>
+                  </a>
+                </li>
+                <li class="soc1als__item">
+                  <a class="soc1als__link button--curcle-big button--curcle-blue" href="/" aria-label="Max" title="Max">
+                    <!-- <img 
+                      class="soc1als__icon" 
+                      style="background-color: transparent; color: var(--color-accent); fill: var(--color-accent);"
+                      src="https://logo-teka.com/wp-content/uploads/2025/07/max-messenger-sign-logo.svg"
+                      alt=""
+                      width="30" height="30"
+                      loading="lazy"  
+                    > -->
+
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_728_769)">
+                        <mask id="mask0_728_769" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28">
+                          <path d="M8.32675 26.0016C8.18534 25.9015 7.99046 25.9286 7.87191 26.0551C6.28764 27.7448 2.23306 28.9301 2.04734 26.6238C2.04734 24.8169 1.64148 23.2942 1.19463 21.6177C0.64735 19.5644 0.0385742 17.2804 0.0385742 13.9608C0.0385742 6.04494 6.53062 0.0917969 14.228 0.0917969C21.9253 0.0917969 27.9604 6.33556 27.9604 14.0377C27.9604 21.7398 21.7332 27.8298 14.3008 27.8298C11.6639 27.8298 10.3843 27.4584 8.32675 26.0016ZM14.4438 6.95525C10.7909 6.76369 7.94032 9.29847 7.31173 13.2657C6.79117 16.5511 7.7141 20.5544 8.50353 20.7559C8.83836 20.8414 9.64413 20.2251 10.2304 19.6723C10.3406 19.5683 10.5072 19.5509 10.6365 19.6299C11.5503 20.1887 12.5849 20.6087 13.7256 20.6684C17.4758 20.8651 20.7991 17.9301 20.9955 14.1796C21.1919 10.4291 18.194 7.15192 14.4438 6.95525Z" fill="white" />
+                        </mask>
+                        <g mask="url(#mask0_728_769)">
+                          <mask id="mask1_728_769" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28">
+                            <path d="M27.9989 0H0V27.9989H27.9989V0Z" fill="white" />
+                          </mask>
+                          <g mask="url(#mask1_728_769)">
+                            <mask id="mask2_728_769" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28">
+                              <path d="M27.9989 0H0V27.9989H27.9989V0Z" fill="white" />
+                            </mask>
+                            <g mask="url(#mask2_728_769)">
+                              <rect width="27.9989" height="27.9989" fill="white" />
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_728_769">
+                          <rect width="28" height="28" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </a>
+                </li>
+                <li class="soc1als__item">
+                  <a class="soc1als__link button--curcle-big button--curcle-blue" href="/" aria-label="WhatsApp" title="WhatsApp">
+                    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M16.9999 2.83301C9.17567 2.83301 2.83325 9.17542 2.83325 16.9997C2.83325 19.6772 3.577 22.1847 4.87042 24.321L3.60675 28.6163C3.5342 28.863 3.52942 29.1246 3.59293 29.3737C3.65644 29.6228 3.78589 29.8502 3.96766 30.0319C4.14944 30.2137 4.37683 30.3432 4.62593 30.4067C4.87503 30.4702 5.13664 30.4654 5.38325 30.3928L9.67859 29.1292C11.8868 30.465 14.4191 31.1696 16.9999 31.1663C24.8242 31.1663 31.1666 24.8239 31.1666 16.9997C31.1666 9.17542 24.8242 2.83301 16.9999 2.83301ZM13.7954 20.2056C16.6613 23.0701 19.3969 23.4483 20.3631 23.4838C21.8322 23.5376 23.263 22.4156 23.8198 21.1137C23.8894 20.9516 23.9146 20.7738 23.8927 20.5988C23.8708 20.4237 23.8026 20.2577 23.6951 20.1178C22.9188 19.1261 21.869 18.4135 20.8433 17.7052C20.6293 17.5568 20.366 17.4971 20.109 17.5389C19.8519 17.5806 19.621 17.7205 19.4649 17.929L18.6149 19.2253C18.57 19.2947 18.5004 19.3444 18.4201 19.3644C18.3399 19.3844 18.2551 19.3732 18.1828 19.3329C17.6063 19.0028 16.7662 18.4418 16.1627 17.8383C15.5592 17.2348 15.0322 16.433 14.7361 15.8933C14.7003 15.8245 14.6901 15.7452 14.7075 15.6696C14.7249 15.5941 14.7687 15.5272 14.831 15.481L16.14 14.5092C16.3274 14.3471 16.4483 14.1216 16.4797 13.8759C16.511 13.6301 16.4506 13.3815 16.31 13.1775C15.6753 12.2482 14.9358 11.0667 13.8634 10.2833C13.7247 10.1836 13.5626 10.1215 13.3929 10.1028C13.2231 10.0842 13.0514 10.1098 12.8944 10.177C11.5911 10.7352 10.4634 12.166 10.5173 13.6379C10.5527 14.6041 10.9309 17.3397 13.7954 20.2056Z" fill="white" />
+                    </svg>
+                  </a>
+                </li>
+                <li class="soc1als__item">
+                  <a class="soc1als__link button--curcle-big button--curcle-blue" href="/" aria-label="Vkontakte" title="Vkontakte">
+                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M34.95 26.1751C34.8585 26.0251 34.2975 24.8056 31.5975 22.2991C28.77 19.6741 29.1495 20.1001 32.5545 15.5641C34.629 12.7996 35.457 11.1121 35.1975 10.3891C34.9515 9.70207 33.4275 9.88357 33.4275 9.88357L28.3545 9.91357C28.3545 9.91357 27.9795 9.86257 27.699 10.0291C27.426 10.1941 27.252 10.5736 27.252 10.5736C27.252 10.5736 26.448 12.7126 25.377 14.5321C23.1165 18.3691 22.212 18.5716 21.843 18.3331C20.9835 17.7781 21.198 16.1011 21.198 14.9116C21.198 11.1916 21.762 9.64207 20.1 9.24157C19.548 9.10657 19.143 9.01957 17.73 9.00457C15.921 8.98507 14.388 9.01057 13.521 9.43507C12.942 9.71707 12.498 10.3486 12.771 10.3846C13.1055 10.4296 13.8645 10.5886 14.268 11.1376C14.7885 11.8426 14.769 13.4341 14.769 13.4341C14.769 13.4341 15.069 17.8111 14.0715 18.3556C13.386 18.7306 12.447 17.9686 10.4325 14.4856C9.74996 13.273 9.14476 12.0185 8.62055 10.7296C8.62055 10.7296 8.47055 10.3636 8.20205 10.1671C7.87805 9.92707 7.42205 9.85207 7.42205 9.85207L2.59955 9.88207C2.59955 9.88207 1.87655 9.90307 1.60955 10.2181C1.37405 10.4986 1.59155 11.0761 1.59155 11.0761C1.59155 11.0761 5.36705 19.9081 9.64055 24.3616C13.563 28.4431 18.0135 28.1761 18.0135 28.1761H20.031C20.031 28.1761 20.64 28.1086 20.9505 27.7726C21.237 27.4651 21.2265 26.8876 21.2265 26.8876C21.2265 26.8876 21.186 24.1801 22.4445 23.7826C23.682 23.3896 25.2735 26.3971 26.9595 27.5551C28.233 28.4311 29.2005 28.2391 29.2005 28.2391L33.7095 28.1761C33.7095 28.1761 36.0675 28.0306 34.9485 26.1766L34.95 26.1751Z" fill="white" />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer__inner">
+          <div class="footer__inner-body">
+            <form class="footer__form form" action="/">
+              <div class="form__body">
+                <div class="form__cell field">
+                  <label class="field__label" for="firstName">
+                    Имя<span class="field__required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input 
+                    class="field__control" 
+                    id="firstName" 
+                    placeholder="Как к вам обращаться" 
+                    required
+                  >
+                </div>
+                <div class="form__cell field">
+                  <label class="field__label" for="phoneNumber">
+                    Телефон<span class="field__required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input 
+                    class="field__control" 
+                    id="phoneNumber" 
+                    placeholder="+7 (___) ___-__-__" 
+                    required
+                  >
+                </div>
+                <div class="form__cell field">
+                  <label class="field__label" for="email">
+                    Эл. почта<span class="field__required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input 
+                    class="field__control" 
+                    id="email" 
+                    placeholder="Ваша эл.почта" 
+                    required
+                  >
+                </div>
+              </div>
+              <div class="form__extra">
+                <div class="form__cell field">
+                  <div class="form__agreement">
+                    <label class="checkbox" for="checkbox">
+                      <input
+                        class="checkbox__input"
+                        id="checkbox"
+                        type="checkbox"
+                        required
+                      />
+                        <span class="checkbox__label">Я даю свое согласие на обработку 
+                          <a class="checkbox__link" href="/" target="_blank">персональных данных</a><span class="field__required-star" aria-hidden="true">*</span>
+                        </span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="footer__inner-extra">
+            <div class="footer__offer">
+              <a class="footer__button button button--blue" href="/">
+                Оставить заявку
+              </a>
+              <a class="button button--curcle-big button--curcle-blue" href="/">
+                <span class="icon icon--white-arrow"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__extra">
+        <div class="footer__unique">
+          <div class="footer__copyright">
+            <p>
+              © <time datetime="2026">2026</time>, Оптисалт
+            </p>
+          </div>
+          <span class="footer__rights">
+            Все права защищены
+          </span>
+        </div>
+        <div class="footer__logo">
+          <a class="logo" href="/">
+            <img 
+              class="logo__image" 
+              src="./images/logo/logo-dark.svg" 
+              alt=""
+              width="162" height="62"  
+            >
+          </a>
+          <span class="footer__BAD">
+            БАД. Не является лекарственным средством. Требуется консультация специалиста
+          </span>
+        </div>
+        <div class="footer__politics">
+          <a class="footer__link" href="/" target="_blank">
+            Оферта
+          </a>
+          <a class="footer__link" href="/" target="_blank">
+            Политика конфиденциальности
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <script type="module" src="./scripts/main.js"></script>
 </body>

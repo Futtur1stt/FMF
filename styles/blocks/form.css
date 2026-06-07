@@ -1,0 +1,29 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.form__body {
+  display: grid;
+  grid-template-columns: repeat(3, 377px);
+  gap: 24px;
+}
+
+.form__agreement {
+  display: flex;
+  column-gap: 8px;
+  padding-block: 2px;
+}
+
+@media (width <= 1500px) {
+  .form {
+    row-gap: 8px;
+  }
+
+  .form__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+  }
+}

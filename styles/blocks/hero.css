@@ -25,6 +25,7 @@
 }
 
 .hero__title {
+  color: var(--color-white);
   font-size: 128px;
   font-weight: 400;
   line-height: 90%;
@@ -56,7 +57,6 @@
 .hero__complex-body {
   font-size: 24px;
   font-weight: 500;
-  line-height: 120%;
 }
 
 .hero__product {
@@ -81,7 +81,6 @@
 .hero__portion {
   font-size: 24px;
   font-weight: 500;
-  line-height: 120%;
   text-align: right;
 }
 
@@ -93,13 +92,12 @@
 }
 
 .hero__subtitle {
+  color: var(--color-white);
   font-size: 32px;
-  line-height: 120%;
 }
 
 .hero__description {
   font-size: 24px;
-  line-height: 120%;
 }
 
 @media (width <= 1500px) {

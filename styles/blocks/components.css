@@ -1,5 +1,4 @@
 .components__body {
-  margin-top: 120px;
   padding-left: 40px;
   padding-right: 80px;
 }
@@ -22,10 +21,6 @@
   font-size: 48px;
   line-height: 110%;
   letter-spacing: -0.01em;
-}
-
-.components__title {
-  color: var(--color-black);
 }
 
 .components__title-description {
@@ -67,15 +62,12 @@
 }
 
 .components__subtitle {
-  color: var(--color-black);
   font-size: 24px;
-  line-height: 120%;
 }
 
 .components__description {
   font-size: 16px;
   font-weight: 400;
-  line-height: 120%;
 }
 
 @media (width <= 1500px) { 
@@ -94,10 +86,6 @@
 }
 
 @media (width <= 1024px) {
-  .components__body {
-    margin-top: 80px;
-  }
-
   .components__main {
     display: flex;
     flex-direction: column;
@@ -144,7 +132,6 @@
 
 @media (width <= 768px) {
   .components__body {
-    margin-top: 64px;
     padding-inline: 16px;
   }
 

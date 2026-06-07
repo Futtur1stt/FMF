@@ -11,16 +11,11 @@
 
 .bordered-card__title {
   font-size: 32px;
-  line-height: 120%;
   text-align: center;
 }
 
 .bordered-card__title--white {
   color: var(--color-white);
-}
-
-.bordered-card__title--black {
-  color: var(--color-black);
 }
 
 .bordered-card__box {
@@ -38,7 +33,6 @@
   row-gap: 8px;
   color: var(--color-white);
   text-align: center;
-  line-height: 120%;
 }
 
 .bordered-card__price {

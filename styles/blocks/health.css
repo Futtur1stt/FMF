@@ -1,5 +1,4 @@
 .health__body {
-  margin-top: 40px;
   background: 
     linear-gradient(to bottom, rgba(0,0,0,0) -10%, rgba(0,0,0,0.4) 100%),
     url(../../images/health/1.jpg) 0 0 / cover no-repeat;
@@ -22,7 +21,6 @@
 }
 
 .health__title {
-  color: var(--color-black);
   font-size: 48px;
   line-height: 110%;
   letter-spacing: -0.01em;
@@ -35,10 +33,6 @@
 }
 
 @media (width <= 1024px) {
-  .health__body {
-    margin-top: 64px;
-  }
-
   .health__main {
     row-gap: 16px;
     background: none;

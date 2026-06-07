@@ -42,6 +42,7 @@
 }
 
 .card__title {
+  color: var(--color-white);
   font-size: 40px;
   line-height: 100%;
   text-align: center;
@@ -49,7 +50,6 @@
 
 .card__description {
   font-size: 18px;
-  line-height: 120%;
   text-align: center;
 }
 

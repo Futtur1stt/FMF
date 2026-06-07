@@ -31,7 +31,6 @@
   color: var(--color-white);
   font-size: 20px;
   font-weight: 500;
-  line-height: 120%;
   text-align: center;
   border-radius: var(--border-radius);
   backdrop-filter: blur(14px);

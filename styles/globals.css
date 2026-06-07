@@ -10,6 +10,7 @@ body {
   color: var(--color-gray);
   font-size: 18px;
   font-weight: 400;
+  line-height: 120%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -23,7 +24,9 @@ a {
 }
 
 h1, h2, h3, h4, h5, h6 {
+  color: var(--color-black);
   font-weight: 500;
+  line-height: 120%;
 }
 
 svg * {

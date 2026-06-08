@@ -17,11 +17,11 @@
 
 .instruction__item {
   &:first-child {
-    background: url(../../images/bordered-card/bg1.jpg) 0 0 / cover no-repeat;
+    background: url(../../images/bordered-card/bg1.webp) 0 0 / cover no-repeat;
   }
 
   &:last-child {
-    background: url(../../images/bordered-card/bg2.jpg) 0 0 / cover no-repeat;
+    background: url(../../images/bordered-card/bg2.webp) 0 0 / cover no-repeat;
   }
 }
 

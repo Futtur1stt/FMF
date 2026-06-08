@@ -28,7 +28,6 @@ export default class SliderControls {
 
     this.items.forEach((item, index) => {
       const itemRect = item.getBoundingClientRect()
-      // Расстояние от левого края контейнера (с учётом padding) до левого края элемента
       const distance = Math.abs(itemRect.left - containerRect.left - containerPaddingLeft)
       if (distance < minDistance) {
         minDistance = distance
@@ -44,7 +43,6 @@ export default class SliderControls {
     const containerRect = this.list.getBoundingClientRect()
     const targetRect = target.getBoundingClientRect()
     const containerPaddingLeft = parseFloat(getComputedStyle(this.list).paddingLeft) || 0
-    // Вычисляем смещение: позиция элемента относительно левого края контейнера (учитываем текущую прокрутку)
     const offset =
       targetRect.left - containerRect.left + this.list.scrollLeft - containerPaddingLeft
     this.list.scrollTo({
